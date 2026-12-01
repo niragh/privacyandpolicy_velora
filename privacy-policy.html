@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Velora Player</title>
+  <meta name="description" content="Privacy Policy for Velora Player (com.player.velora) Android video player application.">
+  <style>
+    :root {
+      --bg-top: #1b1440;
+      --bg-bottom: #0e3a5c;
+      --surface: rgba(255, 255, 255, 0.08);
+      --surface-strong: rgba(12, 10, 40, 0.45);
+      --border: rgba(255, 255, 255, 0.18);
+      --text: #f6f8ff;
+      --muted: #c6d4ec;
+      --accent: #7df9ff;
+      --accent-ink: #0b1730;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.65;
+      background:
+        radial-gradient(circle at 15% 12%, rgba(255, 111, 174, 0.25), transparent 42%),
+        radial-gradient(circle at 88% 34%, rgba(108, 92, 255, 0.28), transparent 44%),
+        radial-gradient(circle at 22% 88%, rgba(0, 201, 167, 0.22), transparent 45%),
+        linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+      background-attachment: fixed;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 28px 24px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+      line-height: 1.2;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-strong);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <span class="badge">Velora Player · com.player.velora</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 1, 2026 &nbsp;·&nbsp; Contact: <a href="mailto:niragtshaji1@gmail.com">niragtshaji1@gmail.com</a></p>
+    </header>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>Velora Player is an Android video player designed to play local videos stored on your device and online video links you choose to open. Your privacy comes first: Velora Player does not require an account, does not display ads, and does not run analytics or user-tracking SDKs.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information We Do Not Collect</h2>
+      <p>We do not collect, store on our servers, sell, or share personal data, including:</p>
+      <ul>
+        <li>Names, phone numbers, or account credentials</li>
+        <li>Device advertising IDs or cross-app tracking identifiers</li>
+        <li>Usage analytics, telemetry, or viewing history on external servers</li>
+        <li>Your local video files, filenames, or device folder structure</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Device Permissions &amp; Why They Are Requested</h2>
+      <ul>
+        <li><strong>Video Media Access</strong> (<code>READ_MEDIA_VIDEO</code> on Android 13+, <code>READ_MEDIA_VISUAL_USER_SELECTED</code> on Android 14+, <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below): Used solely on your device through Android's <code>MediaStore</code> to list playable device videos in their folder structure, generate video frame thumbnails, and play your files. This permission is optional; online link streaming works without granting storage access.</li>
+        <li><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Used solely when you explicitly choose to stream an online video URL or YouTube link.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Data Stored Locally on Your Device</h2>
+      <p>Velora Player stores app preferences locally on your device using Android DataStore Preferences. This data never leaves your device:</p>
+      <ul>
+        <li><strong>Playable recent online links:</strong> URLs and display titles of online links that played successfully. Links that are unsupported or fail to load are discarded and are not saved in Recent or Saved lists.</li>
+        <li><strong>Saved bookmarks &amp; watch progress:</strong> Which videos you bookmarked and your playback resume positions for <em>Continue watching</em>.</li>
+        <li><strong>Unsupported file filter:</strong> Identifiers of local files that failed playback due to an unsupported format so they are kept out of your library.</li>
+        <li><strong>Appearance settings:</strong> Your selected skin, custom accent color, corner roundness, shadow/glow depth, and blur level.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Third-Party Video Links &amp; YouTube Playback</h2>
+      <p>When you open an online video link in Velora Player, your device connects directly to the third-party server hosting that media. Standard network details (such as your IP address and HTTP headers) are received by that server under its own privacy policy.</p>
+      <p>When you play a <strong>YouTube</strong> link inside Velora Player, the video is loaded through YouTube's official IFrame Player API inside an Android <code>WebView</code> (or in the YouTube app/browser if you choose <em>Open in YouTube</em>). YouTube and Google may collect device, usage, and cookie data subject to the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Your Controls &amp; Data Deletion</h2>
+      <ul>
+        <li>Remove individual online links or tap <strong>Clear all</strong> inside the <strong>Online</strong> tab.</li>
+        <li>Remove items from <strong>Saved</strong> anytime with the bookmark toggle.</li>
+        <li>Revoke video storage permissions or clear all local app data anytime in Android System Settings.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>Velora Player does not knowingly collect personal information from children under 13 (or the applicable age in your region). All local library indexing and preferences remain strictly on the user's device.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy from time to time. Any updates will be published on this page with a revised effective date. If you have questions about this Privacy Policy or Velora Player, contact us at <a href="mailto:niragtshaji1@gmail.com">niragtshaji1@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      Velora Player (<code>com.player.velora</code>) · All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
